@@ -1,0 +1,23 @@
+.next
+node_modules
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+
+# Deploy folders on the VPS (scripts/deploy-vps.sh)
+/standalone*/
+/logs/
+
+# Local Playwright scratch logs / snapshots
+.playwright-mcp/
+
+# Tenant/VPS-specific deployment & internal workflow configs (keep local, do not share)
+.github/
+.githooks/
+.agents/
+deploy.sh
+scripts/deploy-production.ps1
+scripts/deploy-vps.sh
+scripts/pm2-kohinoor.config.cjs

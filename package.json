@@ -1,0 +1,39 @@
+{
+  "name": "kohinoor-automation",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -p 4002",
+    "build": "next build",
+    "start": "next start -p 4002",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "db:schema": "node --env-file=.env scripts/apply-schema.mjs",
+    "db:seed": "node --env-file=.env scripts/seed.mjs",
+    "deploy": "powershell -ExecutionPolicy Bypass -File ./scripts/deploy-production.ps1"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "clsx": "^2.1.1",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^1.31.0",
+    "mysql2": "^3.23.3",
+    "next": "16.3.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "xlsx": "^0.18.5",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
